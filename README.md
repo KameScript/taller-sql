@@ -191,3 +191,89 @@ En este bloque se responde a las preguntas:
    - Hacer respaldos antes de cambios importantes.
    - Comentar consultas complejas.
    - Probar primero con `SELECT` la condición que luego se usará en `UPDATE`/`DELETE`.
+
+---
+
+## 🎯 Retos propuestos
+
+Retos diseñados para aplicar DDL, DML y DQL en un contexto similar a un sistema real.
+
+---
+
+### 🧩 Reto 1 – Diseña tu propia tabla `productos`
+
+**Objetivo:** practicar diseño de estructura (DDL) y carga inicial de datos (DML).
+
+Crea una tabla `productos` con al menos estos campos:
+
+- `id` INT, **PRIMARY KEY**, **AUTO_INCREMENT**
+- `nombre` VARCHAR(100), **NOT NULL**
+- `precio` DECIMAL(10,2), **NOT NULL**
+- `existencias` INT, **NOT NULL**
+- `categoria` VARCHAR(50)
+- `creado_en` DATETIME, DEFAULT CURRENT_TIMESTAMP (opcional recomendado)
+
+**Entregables del reto:**
+1. Script `CREATE TABLE productos`.
+2. Insertar **al menos 5 productos**.
+3. Validar con un `SELECT *`.
+
+---
+
+### 🧩 Reto 2 – Consultas con filtros y orden
+
+**Objetivo:** dominar `SELECT` con `WHERE`, `ORDER BY` y `LIMIT`.
+
+Usando la tabla `productos`, escribe consultas para:
+
+1. Productos con **precio > 100**.
+2. Productos de una **categoría específica**.
+3. Ordenar por **precio descendente**.
+4. Mostrar los **3 productos más baratos**.
+5. Productos con **existencias <= 10**.
+6. Búsquedas por nombre con `LIKE`.
+
+---
+
+### 🧩 Reto 3 – Reportes con funciones agregadas
+
+**Objetivo:** introducir pensamiento de reportes usando agregaciones.
+
+Usa `clientes` o `productos` para resolver:
+
+1. Contar registros totales.
+2. Contar clientes por ciudad.
+3. Calcular el **precio promedio**.
+4. Obtener el **producto más caro**.
+5. Obtener el **producto más barato**.
+6. (Opcional) Calcular el valor total estimado del inventario.
+
+---
+
+### 🧩 Reto extra – Modificar estructura (ALTER TABLE)
+
+**Objetivo:** practicar cambios controlados en el modelo de datos.
+
+Sobre la tabla clientes o productos:
+
+1. Agregar una nueva columna: telefono VARCHAR(20) a clientes, o descuento DECIMAL(5,2) a productos.
+2. Modificar el tamaño de una columna existente.
+3. (Opcional) Eliminar una columna que no se necesite.
+
+Usa ALTER TABLE para cada cambio.
+
+> Nota: en sistemas reales estos cambios se gestionan con migraciones y se prueban antes de aplicarlos en producción.
+
+---
+
+## ✅ Conclusiones del bloque de ejercicios
+
+Al finalizar este bloque, tu objetivo es poder:
+
+- **Crear** una base de datos y **definir** tablas correctamente (DDL).
+- **Insertar**, **actualizar** y **eliminar** información de forma segura (DML).
+- **Consultar** datos usando filtros, ordenamientos y límites (DQL).
+- Construir consultas para **reportes básicos** con agregaciones.
+
+---
+
